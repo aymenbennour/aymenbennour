@@ -1,6 +1,6 @@
  👋 Hi, I'm Aymen Bennour
 
-🎯 Junior AI Consultant | Data Scientist | Machine Learning Engineer
+🎯 AI Consultant | Data Scientist | Machine Learning Engineer
 💡 Passionate about AI-driven innovation, Generative AI, and intelligent automation
 
 🚀 About Me
